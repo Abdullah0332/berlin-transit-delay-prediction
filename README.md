@@ -103,7 +103,7 @@ end-to-end test runs `build` and `train` on the committed sample. The tests that
 the model beats the baselines use a synthetic table generated in `tests/conftest.py`, with a
 delay that depends on line and hour by construction. It is labelled synthetic there and says
 nothing about real transit. The GitHub Actions workflow in `.github/workflows/tests.yml` is
-runs the suite on Python 3.11 and 3.13.
+runs the suite on Python 3.11 and 3.15.
 
 ## Results
 
