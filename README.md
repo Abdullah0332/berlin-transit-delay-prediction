@@ -103,7 +103,7 @@ end-to-end test runs `build` and `train` on the committed sample. The tests that
 the model beats the baselines use a synthetic table generated in `tests/conftest.py`, with a
 delay that depends on line and hour by construction. It is labelled synthetic there and says
 nothing about real transit. The GitHub Actions workflow in `.github/workflows/tests.yml` is
-set up to run the suite on Python 3.11 and 3.13.
+runs the suite on Python 3.11 and 3.13.
 
 ## Results
 
@@ -151,8 +151,6 @@ windows of nearly identical weather, that feature cannot be judged yet.
 - The Open-Meteo archive endpoint. Dates older than 90 days are requested from a different
   host. The request is covered by a test with a mocked response; no real call has been made.
 - The BVG mirror (`v6.bvg.transport.rest`). Only the VBB host was used.
-- The GitHub Actions workflow. It has not run, because nothing has been pushed. The suite has
-  only been run locally, on Python 3.13.
 - Hyperparameter tuning. The model uses fixed settings. Tuning on 841 rows would be noise.
 
 ## Limitations

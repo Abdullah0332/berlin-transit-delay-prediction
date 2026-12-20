@@ -39,6 +39,12 @@ def time_split(dataset: pd.DataFrame, test_fraction: float) -> tuple[pd.DataFram
     return ordered.iloc[:cut], ordered.iloc[cut:]
 
 
+def _observed_numeric(frame: pd.DataFrame) -> list[str]:
+    # scikit-learn 1.9 cannot bin a column with no values, which is every weather column
+    # when the dataset was built without --weather.
+    return [column for column in NUMERIC_FEATURES if frame[column].notna().any()]
+
+
 def build_pipeline(random_state: int = 0) -> Pipeline:
     # Unseen categories become NaN, which the model treats as missing.
     # max_categories keeps each column under the model's limit of 255 categories.
@@ -46,7 +52,7 @@ def build_pipeline(random_state: int = 0) -> Pipeline:
         handle_unknown="use_encoded_value", unknown_value=np.nan, max_categories=250
     )
     columns = ColumnTransformer(
-        [("categorical", encoder, CATEGORICAL_FEATURES), ("numeric", "passthrough", NUMERIC_FEATURES)]
+        [("categorical", encoder, CATEGORICAL_FEATURES), ("numeric", "passthrough", _observed_numeric)]
     )
     regressor = HistGradientBoostingRegressor(
         # Absolute error keeps a few very late trips from dominating the fit.
