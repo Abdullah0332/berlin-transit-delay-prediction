@@ -1,0 +1,13 @@
+# Stations to poll. Ids are VBB station ids; look one up with
+#   curl 'https://v6.vbb.transport.rest/locations?query=alexanderplatz&results=3'
+stations:
+  - { id: "900100003", name: "S+U Alexanderplatz" }
+  - { id: "900023201", name: "S+U Zoologischer Garten" }
+  - { id: "900003201", name: "S+U Berlin Hauptbahnhof" }
+  - { id: "900100001", name: "S+U Friedrichstr." }
+  - { id: "900120003", name: "S Ostkreuz" }
+  - { id: "900058101", name: "S Suedkreuz" }
+  - { id: "900007102", name: "S+U Gesundbrunnen" }
+  - { id: "900120004", name: "S+U Warschauer Str." }
+  - { id: "900078101", name: "U Hermannplatz" }
+  - { id: "900013102", name: "U Kottbusser Tor" }

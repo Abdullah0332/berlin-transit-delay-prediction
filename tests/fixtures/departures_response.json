@@ -1,0 +1,409 @@
+{
+ "departures": [
+  {
+   "tripId": "1|73193|59|86|19122026",
+   "stop": {
+    "type": "stop",
+    "id": "300102070",
+    "name": "U Kottbusser Tor (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "300102070",
+     "latitude": 52.499053,
+     "longitude": 13.418378
+    },
+    "products": {
+     "suburban": false,
+     "subway": true,
+     "tram": false,
+     "bus": true,
+     "ferry": false,
+     "express": false,
+     "regional": false
+    },
+    "station": {
+     "type": "station",
+     "id": "900013102",
+     "name": "U Kottbusser Tor (Berlin)",
+     "location": {
+      "type": "location",
+      "id": "900013102",
+      "latitude": 52.499044,
+      "longitude": 13.417749
+     },
+     "products": {
+      "suburban": false,
+      "subway": true,
+      "tram": false,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": false
+     },
+     "isMeta": true,
+     "ids": {
+      "ifopt": "de:11000:900013102"
+     },
+     "stationDHID": "de:11000:900013102"
+    },
+    "ids": {
+     "ifopt": "de:11000:900013102::1"
+    },
+    "stationDHID": "de:11000:900013102::1"
+   },
+   "when": "2026-12-19T19:53:00+01:00",
+   "plannedWhen": "2026-12-19T19:50:00+01:00",
+   "delay": 180,
+   "platform": "1 (U1/U3)",
+   "plannedPlatform": "1 (U1/U3)",
+   "prognosisType": "prognosed",
+   "direction": "Krumme Lanke",
+   "provenance": null,
+   "line": {
+    "type": "line",
+    "id": "de-vbb-11000000-u-bahn-u3",
+    "fahrtNr": "16665",
+    "name": "U3",
+    "public": true,
+    "adminCode": "BVU---",
+    "productName": "U",
+    "mode": "train",
+    "product": "subway",
+    "operator": {
+     "type": "operator",
+     "id": "berliner-verkehrsbetriebe",
+     "name": "Berliner Verkehrsbetriebe"
+    },
+    "color": {
+     "fg": "#fff",
+     "bg": "#00ff66"
+    }
+   },
+   "remarks": [],
+   "origin": null,
+   "destination": {
+    "type": "stop",
+    "id": "300122001",
+    "name": "U Krumme Lanke (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "300122001",
+     "latitude": 52.443482,
+     "longitude": 13.241407
+    },
+    "products": {
+     "suburban": false,
+     "subway": true,
+     "tram": false,
+     "bus": true,
+     "ferry": false,
+     "express": false,
+     "regional": false
+    },
+    "station": {
+     "type": "station",
+     "id": "900050201",
+     "name": "U Krumme Lanke (Berlin)",
+     "location": {
+      "type": "location",
+      "id": "900050201",
+      "latitude": 52.442619,
+      "longitude": 13.240356
+     },
+     "products": {
+      "suburban": false,
+      "subway": true,
+      "tram": false,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": false
+     },
+     "isMeta": true,
+     "ids": {
+      "ifopt": "de:11000:900050201"
+     },
+     "stationDHID": "de:11000:900050201"
+    },
+    "ids": {
+     "ifopt": "de:11000:900050201::1"
+    },
+    "stationDHID": "de:11000:900050201::1"
+   },
+   "currentTripPosition": {
+    "type": "location",
+    "latitude": 52.498882,
+    "longitude": 13.416706
+   }
+  },
+  {
+   "tripId": "1|72209|48|86|19122026",
+   "stop": {
+    "type": "stop",
+    "id": "300102071",
+    "name": "U Kottbusser Tor (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "300102071",
+     "latitude": 52.498927,
+     "longitude": 13.418423
+    },
+    "products": {
+     "suburban": false,
+     "subway": true,
+     "tram": false,
+     "bus": true,
+     "ferry": false,
+     "express": false,
+     "regional": false
+    },
+    "station": {
+     "type": "station",
+     "id": "900013102",
+     "name": "U Kottbusser Tor (Berlin)",
+     "location": {
+      "type": "location",
+      "id": "900013102",
+      "latitude": 52.499044,
+      "longitude": 13.417749
+     },
+     "products": {
+      "suburban": false,
+      "subway": true,
+      "tram": false,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": false
+     },
+     "isMeta": true,
+     "ids": {
+      "ifopt": "de:11000:900013102"
+     },
+     "stationDHID": "de:11000:900013102"
+    },
+    "ids": {
+     "ifopt": "de:11000:900013102::2"
+    },
+    "stationDHID": "de:11000:900013102::2"
+   },
+   "when": "2026-12-19T19:53:00+01:00",
+   "plannedWhen": "2026-12-19T19:52:00+01:00",
+   "delay": 60,
+   "platform": "2 (U1/U3)",
+   "plannedPlatform": "2 (U1/U3)",
+   "prognosisType": "prognosed",
+   "direction": "Warschauer Straße",
+   "provenance": null,
+   "line": {
+    "type": "line",
+    "id": "de-vbb-11000000-u-bahn-u1",
+    "fahrtNr": "13180",
+    "name": "U1",
+    "public": true,
+    "adminCode": "BVU---",
+    "productName": "U",
+    "mode": "train",
+    "product": "subway",
+    "operator": {
+     "type": "operator",
+     "id": "berliner-verkehrsbetriebe",
+     "name": "Berliner Verkehrsbetriebe"
+    },
+    "color": {
+     "fg": "#fff",
+     "bg": "#55f200"
+    }
+   },
+   "remarks": [],
+   "origin": null,
+   "destination": {
+    "type": "stop",
+    "id": "300167001",
+    "name": "S+U Warschauer Str. (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "300167001",
+     "latitude": 52.504842,
+     "longitude": 13.448806
+    },
+    "products": {
+     "suburban": true,
+     "subway": true,
+     "tram": true,
+     "bus": true,
+     "ferry": false,
+     "express": false,
+     "regional": false
+    },
+    "station": {
+     "type": "station",
+     "id": "900120004",
+     "name": "S+U Warschauer Str. (Berlin)",
+     "location": {
+      "type": "location",
+      "id": "900120004",
+      "latitude": 52.505768,
+      "longitude": 13.449157
+     },
+     "products": {
+      "suburban": true,
+      "subway": true,
+      "tram": true,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": false
+     },
+     "isMeta": true,
+     "ids": {
+      "ifopt": "de:11000:900120004"
+     },
+     "stationDHID": "de:11000:900120004"
+    },
+    "ids": {
+     "ifopt": "de:11000:900120004::1"
+    },
+    "stationDHID": "de:11000:900120004::1"
+   },
+   "currentTripPosition": {
+    "type": "location",
+    "latitude": 52.499062,
+    "longitude": 13.420383
+   }
+  },
+  {
+   "tripId": "1|32614|0|86|19122026",
+   "stop": {
+    "type": "stop",
+    "id": "313769002",
+    "name": "U Kottbusser Tor (Berlin) [Reichenberger Str.]",
+    "location": {
+     "type": "location",
+     "id": "313769002",
+     "latitude": 52.49944,
+     "longitude": 13.417092
+    },
+    "products": {
+     "suburban": false,
+     "subway": false,
+     "tram": false,
+     "bus": true,
+     "ferry": false,
+     "express": false,
+     "regional": false
+    },
+    "station": {
+     "type": "station",
+     "id": "900013173",
+     "name": "U Kottbusser Tor (Berlin) [Reichenberger Str.]",
+     "location": {
+      "type": "location",
+      "id": "900013173",
+      "latitude": 52.499449,
+      "longitude": 13.41676
+     },
+     "products": {
+      "suburban": false,
+      "subway": true,
+      "tram": false,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": false
+     },
+     "isMeta": true,
+     "ids": {
+      "ifopt": "de:11000:900013173"
+     },
+     "stationDHID": "de:11000:900013173"
+    },
+    "ids": {
+     "ifopt": "de:11000:900013102::12"
+    },
+    "stationDHID": "de:11000:900013102::12"
+   },
+   "when": "2026-12-19T19:54:00+01:00",
+   "plannedWhen": "2026-12-19T19:54:00+01:00",
+   "delay": 0,
+   "platform": null,
+   "plannedPlatform": null,
+   "prognosisType": "prognosed",
+   "direction": "S Ostbahnhof",
+   "provenance": null,
+   "line": {
+    "type": "line",
+    "id": "de-vbb-11000000-bus-140",
+    "fahrtNr": "106703",
+    "name": "140",
+    "public": true,
+    "adminCode": "BVB---",
+    "productName": "Bus",
+    "mode": "bus",
+    "product": "bus",
+    "operator": {
+     "type": "operator",
+     "id": "berliner-verkehrsbetriebe",
+     "name": "Berliner Verkehrsbetriebe"
+    }
+   },
+   "remarks": [],
+   "origin": null,
+   "destination": {
+    "type": "stop",
+    "id": "300188002",
+    "name": "S Ostbahnhof (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "300188002",
+     "latitude": 52.509517,
+     "longitude": 13.43446
+    },
+    "products": {
+     "suburban": true,
+     "subway": false,
+     "tram": false,
+     "bus": true,
+     "ferry": false,
+     "express": true,
+     "regional": true
+    },
+    "station": {
+     "type": "station",
+     "id": "900120005",
+     "name": "S Ostbahnhof (Berlin)",
+     "location": {
+      "type": "location",
+      "id": "900120005",
+      "latitude": 52.510335,
+      "longitude": 13.435089
+     },
+     "products": {
+      "suburban": true,
+      "subway": false,
+      "tram": false,
+      "bus": true,
+      "ferry": false,
+      "express": true,
+      "regional": true
+     },
+     "isMeta": true,
+     "ids": {
+      "ifopt": "de:11000:900120005"
+     },
+     "stationDHID": "de:11000:900120005"
+    },
+    "ids": {
+     "ifopt": "de:11000:900120005::2"
+    },
+    "stationDHID": "de:11000:900120005::2"
+   },
+   "currentTripPosition": {
+    "type": "location",
+    "latitude": 52.499862,
+    "longitude": 13.415555
+   }
+  }
+ ],
+ "realtimeDataUpdatedAt": 1797706374
+}
